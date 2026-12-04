@@ -1,0 +1,13 @@
+# Local H2 database files
+backend/data/
+
+# Frontend
+frontend/.next/
+frontend/node_modules/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
